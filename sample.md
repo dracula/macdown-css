@@ -4,7 +4,7 @@ A dark theme for rendered markdown using the official [Dracula](https://draculat
 
 ## Text Formatting
 
-Regular text looks like this. You can make text **bold** or *italic*, or even ***both***. Here's some `inline code` and a [link](#).
+Regular text looks like this. You can make text **bold** or _italic_, or even **_both_**. Here's some `inline code` and a [link](#).
 
 ### Blockquotes
 
@@ -24,8 +24,8 @@ Regular text looks like this. You can make text **bold** or *italic*, or even **
 
 ```javascript
 function greet(name) {
-    console.log(`Hello, ${name}!`);
-    return true;
+  console.log(`Hello, ${name}!`);
+  return true;
 }
 
 greet("Dracula");
@@ -34,7 +34,7 @@ greet("Dracula");
 ### Table
 
 | Color  | Hex       | Usage    |
-|--------|-----------|----------|
+| ------ | --------- | -------- |
 | Purple | `#BD93F9` | Headings |
 | Cyan   | `#8BE9FD` | Links    |
 | Green  | `#50FA7B` | Code     |
@@ -60,4 +60,4 @@ greet("Dracula");
 
 ---
 
-*Built with the official Dracula color specification.*
+_Built with the official Dracula color specification._
